@@ -1,0 +1,14 @@
+body {
+     font-family: "Open Sans", sans-serif;
+     background-color: var(--bg-color);
+}
+
+h1, h2, h3 {
+      font-family: "Oswald", sans-serif;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
